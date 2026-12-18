@@ -6,11 +6,11 @@ const Footer = () => {
             <div className={styles.copy}>©&nbsp;
                 <a
                     className={styles.link}
-                    href="https://bryzgalov1.github.io"
+                    href="https://github.com/bryzgalov1/s-c"
                     target="_blank"
                     rel="noopener noreferrer"
                 >
-                    bryzgalov1.github.io
+                    github.com/bryzgalov1/s-c
                 </a>
             </div>
         </div>
