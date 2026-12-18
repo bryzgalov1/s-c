@@ -1,0 +1,21 @@
+.DefaultProps {
+	position: relative;
+	display: flex;
+	flex-flow: column;
+	gap: 7px;
+}
+
+.DefaultProps__row {
+	display: flex;
+	flex-flow: row nowrap;
+	gap: 7px;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.DefaultProps__label {
+	cursor: pointer;
+	font-size: 13px;
+	line-height: 16px;
+	color: var(--text-secondary);
+}

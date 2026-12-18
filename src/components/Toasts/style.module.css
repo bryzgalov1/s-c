@@ -1,0 +1,81 @@
+/* Столбик тостов: фиксирован сверху по центру.
+   z-index 2 — выше оверлея Loading (у него z-index: 1). */
+.Toasts {
+    position: fixed;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    pointer-events: none;
+}
+
+/* Каждый тост ловит клики сам: контейнер не должен перекрывать страницу.
+   Прямоугольная плашка с цветной полосой-разметкой слева. */
+.Toast {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 240px;
+    max-width: min(420px, calc(100vw - 24px));
+    padding: 9px 12px 9px 14px;
+    font-size: 14px;
+    color: var(--toast-color);
+    background: var(--toast-bg);
+    border: none;
+    border-radius: 0;
+    border-left: 3px solid var(--accent);
+    box-shadow: var(--shadow-lg);
+    pointer-events: auto;
+    animation-name: toast-in;
+    animation-duration: 0.18s;
+    animation-timing-function: ease-out;
+}
+
+/* Инфо — тушь-плашка; в тёмной теме — светлая (инверсия через токены). */
+.Toast--info {
+    background: var(--toast-bg);
+    color: var(--toast-color);
+}
+
+/* Ошибка — красный карандаш */
+.Toast--err {
+    background: var(--toast-error-bg);
+    color: var(--toast-error-color);
+    border-left-color: var(--toast-error-color);
+}
+
+.Toast__msg {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.Toast__close {
+    border: none;
+    background: transparent;
+    color: inherit;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1;
+    padding: 0 2px;
+    cursor: pointer;
+}
+
+.Toast__close:hover {
+    opacity: 0.7;
+}
+
+/* Появление: лёгкое «сползание» сверху. */
+@keyframes toast-in {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

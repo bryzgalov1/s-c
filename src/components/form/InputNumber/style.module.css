@@ -1,0 +1,77 @@
+.InputNumber {
+	display: inline-flex;
+	align-items: stretch;
+	gap: 0;
+}
+
+.InputNumber__field {
+	box-sizing: border-box;
+	display: block;
+	margin: 0;
+	padding: 0 6px;
+	height: 27px;
+	min-width: 3ch;
+	color: var(--text-primary);
+	background: var(--bg-primary);
+	border: 1px solid var(--border-color);
+	border-right: none;
+	border-radius: 0;
+	font-size: 14px;
+	line-height: 14px;
+	font-family: var(--font-mono);
+	overflow: hidden;
+}
+
+.InputNumber__field:focus {
+	outline: none;
+	border-color: var(--accent);
+	box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+.InputNumber__buttons {
+	display: flex;
+	flex-direction: column;
+	flex: 0 0 auto;
+	position: relative;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.InputNumber__button {
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 20px;
+	height: 50%;
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--border-color);
+	background: var(--bg-secondary);
+	color: var(--text-secondary);
+	font-size: 8px;
+	line-height: 1;
+	font-family: inherit;
+	cursor: pointer;
+	user-select: none;
+	border-radius: 0;
+}
+
+.InputNumber__button:first-child {
+	border-bottom: none;
+}
+
+.InputNumber__button:hover:not(:disabled) {
+	background: var(--accent-soft);
+	color: var(--accent);
+}
+
+.InputNumber__button:active:not(:disabled) {
+	background: var(--accent-dim);
+	color: var(--accent);
+}
+
+.InputNumber__button:disabled {
+	opacity: 0.4;
+	cursor: default;
+}

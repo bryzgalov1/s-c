@@ -1,0 +1,11 @@
+.ConfigFigureForm {
+	display: flex;
+	flex-flow: column nowrap;
+	gap: 7px;
+	align-items: normal;
+	justify-content: flex-start;
+}
+
+.ConfigFigureForm__hr {
+	border-top: 1px solid var(--border-color);
+}

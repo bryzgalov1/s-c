@@ -1,0 +1,39 @@
+.Fallback {
+	padding: 64px 24px;
+	text-align: center;
+	display: flex;
+	flex-flow: column nowrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.Fallback__title {
+	margin: 0;
+	font-size: 22px;
+	line-height: 28px;
+	font-weight: 600;
+	color: var(--text-primary);
+}
+
+.Fallback__text {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.5;
+	color: var(--text-secondary);
+}
+
+.Fallback__actions {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 16px;
+	margin-top: 8px;
+}
+
+.Fallback__link {
+	color: var(--link-color);
+}
+
+.Fallback__link:hover {
+	color: var(--link-hover);
+}

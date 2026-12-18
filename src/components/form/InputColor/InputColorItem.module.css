@@ -1,0 +1,18 @@
+.InputColorItem {
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(34, 31, 25, 0.2);
+  border-radius: 0;
+  cursor: pointer;
+  user-select: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.InputColorItem--selected {
+  cursor: default;
+  box-shadow: 0 0 0 2px var(--bg-card), 0 0 0 3px var(--text-primary);
+}
+
+.InputColorItem--selected:hover {
+  box-shadow: 0 0 0 2px var(--bg-card), 0 0 0 3px var(--text-primary);
+}

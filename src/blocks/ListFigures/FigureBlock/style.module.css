@@ -1,0 +1,52 @@
+.FigureBlock {
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	gap: 3px;
+	min-width: 0;
+	cursor: pointer;
+}
+
+.FigureBlock--focused {
+	cursor: default;
+}
+
+/* Цветовая метка — какой краской нарисована фигура */
+.FigureBlock__swatch {
+	flex: none;
+	width: 12px;
+	height: 12px;
+	border: 1px solid rgba(34, 31, 25, 0.25);
+}
+
+.FigureBlock__title {
+	flex: 1;
+	min-width: 0;
+	font-size: 11px;
+	line-height: 16px;
+	color: var(--text-secondary);
+	transition: color 0.15s ease;
+	user-select: none;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	pointer-events: none;
+}
+
+.FigureBlock:hover .FigureBlock__title {
+	color: var(--text-primary);
+}
+
+.FigureBlock--focused .FigureBlock__title {
+	color: var(--text-primary);
+	font-weight: 600;
+}
+
+.FigureBlock__controls {
+	display: flex;
+	align-items: center;
+	flex-wrap: nowrap;
+	gap: 4px;
+	flex: none;
+	margin: 0 0 0 auto;
+}

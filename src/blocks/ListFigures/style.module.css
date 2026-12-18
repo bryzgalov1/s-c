@@ -1,0 +1,22 @@
+.ListFigures {
+	display: flex;
+	flex-flow: column nowrap;
+	gap: 6px;
+}
+
+.ListFigures__row {
+	padding: 2px 2px 2px 6px;
+	background: var(--bg-primary);
+	border: 1px solid var(--border-color);
+	border-radius: 0;
+	transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ListFigures__row:hover {
+	border-color: var(--accent);
+}
+
+.ListFigures__row--focused {
+	border-color: var(--accent);
+	background: var(--accent-dim);
+}

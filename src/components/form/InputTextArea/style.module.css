@@ -1,0 +1,26 @@
+.InputTextArea {
+	display: block;
+	width: 100%;
+	min-height: 50px;
+
+	margin: 0;
+	padding: 6px 8px;
+	font-family: inherit;
+	font-size: 15px;
+	line-height: 19px;
+	outline: none;
+	border: 1px solid var(--border-color);
+	border-radius: 0;
+	box-sizing: border-box;
+	color: var(--text-primary);
+	background: var(--bg-primary);
+	resize: vertical;
+	overflow: hidden;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.InputTextArea:active,
+.InputTextArea:focus {
+	border-color: var(--accent);
+	box-shadow: 0 0 0 2px var(--accent-soft);
+}

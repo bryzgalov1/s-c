@@ -1,0 +1,54 @@
+.Header {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: center;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 60px;
+	gap: 4px 20px;
+	background: var(--bg-card);
+	border-bottom: 1px solid var(--border-color);
+	position: relative;
+}
+
+.HeaderLink {
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 0px;
+}
+
+.HeaderLinkDel {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 22px;
+	padding: 0;
+	border: none;
+	background: transparent;
+	color: var(--text-secondary);
+	cursor: pointer;
+	transition: color 120ms ease, background-color 120ms ease;
+	position: relative;
+	top: -1px;
+}
+
+.HeaderLinkDel:hover {
+	color: var(--on-danger);
+	background-color: var(--accent);
+}
+
+.HeaderLinkDelIcon {
+	display: block;
+}
+
+.HeaderTheme {
+	position: absolute;
+	inset: 0 0 0 auto;
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: center;
+	align-items: center;
+}

@@ -1,0 +1,18 @@
+.Rectangle {
+	box-sizing: border-box;
+	background: transparent;
+	border: 1px solid transparent;
+	cursor: move;
+}
+
+.Rectangle:hover {
+	outline: 2px solid var(--accent);
+}
+
+.Rectangle--drag {
+	background: var(--accent-dim);
+}
+
+.Rectangle--focused {
+	outline: 2px solid var(--accent);
+}

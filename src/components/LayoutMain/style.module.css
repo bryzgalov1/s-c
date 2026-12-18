@@ -1,0 +1,38 @@
+.LayoutMain {
+	min-height: 100vh;
+	padding: 24px 16px;
+	display: grid;
+	justify-content: center;
+	background: var(--board-bg);
+	grid-template-columns: minmax(0, 900px);
+}
+
+.LayoutMain__sheet {
+	overflow: hidden;
+	display: grid;
+	grid-template-rows: auto 1fr auto;
+	background: var(--bg-card);
+	border: 1px solid var(--border-color);
+	box-shadow:
+		inset 0 0 0 3px var(--bg-card),
+		inset 0 0 0 4px var(--border-color),
+		var(--shadow-lg);
+}
+
+.LayoutMain__header {
+	position: relative;
+}
+
+.LayoutMain__main {
+	min-width: 0;
+}
+
+.LayoutMain__footer {
+	position: relative;
+}
+
+@media (max-width: 640px) {
+	.LayoutMain {
+		padding: 8px;
+	}
+}

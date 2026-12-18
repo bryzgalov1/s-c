@@ -1,0 +1,9 @@
+/* Карточка панели — листок на бумаге: прямые углы, тонкая рамка */
+.SidebarCard {
+	margin: 0 7px;
+	background: var(--bg-card);
+	border: 1px solid var(--border-color);
+	padding: 7px;
+	border-radius: 0;
+	box-shadow: var(--shadow);
+}

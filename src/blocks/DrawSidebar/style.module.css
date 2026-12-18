@@ -1,0 +1,45 @@
+.DrawSidebar {
+	display: flex;
+	flex-flow: column nowrap;
+	gap: 7px;
+}
+
+/* Размерная надпись холста */
+.DrawSidebar__sheet {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: space-between;
+	align-items: baseline;
+	padding: 1px 0 3px;
+}
+
+.DrawSidebar__sheetLabel {
+	font-family: var(--font-mono);
+	font-size: 12px;
+	line-height: 16px;
+	color: var(--text-secondary);
+}
+
+.DrawSidebar__sheetSize {
+	font-family: var(--font-mono);
+	font-size: 15px;
+	line-height: 18px;
+	font-weight: 600;
+	color: var(--text-primary);
+}
+
+/* Линия-разделитель между группами */
+.DrawSidebar__sep {
+	height: 1px;
+	margin: 4px 0;
+	background: var(--border-color);
+}
+
+/* Подпись группы инструментов */
+.DrawSidebar__section {
+	font-family: var(--font-mono);
+	font-size: 12px;
+	line-height: 16px;
+	color: var(--text-secondary);
+	padding: 2px 0 0;
+}

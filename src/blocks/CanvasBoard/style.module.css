@@ -1,0 +1,10 @@
+.CanvasBoard {
+	position: absolute;
+	inset: 0;
+	overflow: scroll;
+	background: var(--board-bg);
+}
+
+.CanvasBoard__stage {
+	position: relative;
+}

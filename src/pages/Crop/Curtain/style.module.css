@@ -1,0 +1,5 @@
+.Curtain {
+	position: absolute;
+	pointer-events: none;
+	box-shadow: 0 0 0 calc(100vw + 100vh) var(--curtain);
+}

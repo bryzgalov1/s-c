@@ -1,0 +1,11 @@
+.HoveredBlock {
+	background: rgb(44, 36, 36);
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 0;
+	height: 0;
+	cursor: pointer;
+	opacity: 0.3;
+	cursor: pointer;
+}

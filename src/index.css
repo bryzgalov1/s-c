@@ -1,0 +1,180 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: auto;
+	font-size: 16px;
+}
+
+/* ===== Шрифты: IBM Plex (SIL OFL 1.1), самохостинг ===== */
+
+@font-face {
+	font-family: 'IBM Plex Sans';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/IBMPlexSans-Regular.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'IBM Plex Sans';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/fonts/IBMPlexSans-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'IBM Plex Mono';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('/fonts/IBMPlexMono-Regular.woff2') format('woff2');
+}
+
+@font-face {
+	font-family: 'IBM Plex Mono';
+	font-style: normal;
+	font-weight: 600;
+	font-display: swap;
+	src: url('/fonts/IBMPlexMono-SemiBold.woff2') format('woff2');
+}
+
+/* ===== Дизайн-токены: чертёжная бумага ===== */
+
+/* Светлая тема — лист бумаги: серо-тёплая бумага, тушь, синька-штамп,
+   красный карандаш только для ошибок. Значения по умолчанию
+   (работают до JS и без data-theme). */
+:root,
+[data-theme="light"] {
+	color-scheme: light;
+
+	--bg-primary: #ece9e0;
+	--bg-secondary: #e3dfd3;
+	--bg-card: #f6f4ee;
+	--text-primary: #221f19;
+	--text-secondary: #6e675b;
+	--border-color: #c6c0b1;
+
+	--accent: #2e5fbf;
+	--accent-hover: #264e9d;
+	--accent-active: #1d3c7a;
+	--accent-dim: rgba(46, 95, 191, 0.1);
+	--accent-soft: #dde5f3;
+	--on-accent: #f6f4ee;
+
+	--link-color: #2e5fbf;
+	--link-hover: #264e9d;
+
+	--danger: #a63027;
+	--on-danger: #f6f4ee;
+
+	--toast-bg: #221f19;
+	--toast-color: #f6f4ee;
+	--toast-error-bg: #a63027;
+	--toast-error-color: #f6f4ee;
+
+	--overlay: rgba(236, 233, 224, 0.86);
+	--curtain: rgba(34, 31, 25, 0.45);
+	--shadow: 0 1px 2px rgba(34, 31, 25, 0.14);
+	--shadow-lg: 0 10px 28px rgba(34, 31, 25, 0.2);
+
+	--board-paper: #e9e5da;
+	--grid-weak: #ddd8cb;
+	--grid-strong: #cfc9ba;
+}
+
+/* Тёмная тема — чертёжный стол под лампой */
+[data-theme="dark"] {
+	color-scheme: dark;
+
+	--bg-primary: #15171a;
+	--bg-secondary: #111316;
+	--bg-card: #1e2125;
+	--text-primary: #e9e6de;
+	--text-secondary: #9a9389;
+	--border-color: #363b42;
+
+	--accent: #7ca0e8;
+	--accent-hover: #92b1ee;
+	--accent-active: #6690e2;
+	--accent-dim: rgba(124, 160, 232, 0.16);
+	--accent-soft: #232b3d;
+	--on-accent: #15171a;
+
+	--link-color: #7ca0e8;
+	--link-hover: #92b1ee;
+
+	--danger: #e0665d;
+	--on-danger: #15171a;
+
+	--toast-bg: #e9e6de;
+	--toast-color: #15171a;
+	--toast-error-bg: #e0665d;
+	--toast-error-color: #15171a;
+
+	--overlay: rgba(21, 23, 26, 0.86);
+	--curtain: rgba(8, 9, 10, 0.6);
+	--shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+	--shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.55);
+
+	--board-paper: #191c20;
+	--grid-weak: #23272c;
+	--grid-strong: #2b3036;
+}
+
+/* ===== Миллиметровка: мелкая клетка 20px + крупная 100px ===== */
+
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+	--board-bg:
+		repeating-linear-gradient(0deg, transparent 0 19px, var(--grid-weak) 19px 20px),
+		repeating-linear-gradient(90deg, transparent 0 19px, var(--grid-weak) 19px 20px),
+		repeating-linear-gradient(0deg, transparent 0 99px, var(--grid-strong) 99px 100px),
+		repeating-linear-gradient(90deg, transparent 0 99px, var(--grid-strong) 99px 100px),
+		linear-gradient(var(--board-paper), var(--board-paper));
+}
+
+html {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	width: 100%;
+	background: var(--bg-primary);
+	color: var(--text-primary);
+	font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.5;
+}
+
+body {
+	height: 100%;
+	min-height: 100%;
+	background: var(--bg-primary);
+	color: var(--text-primary);
+}
+
+#root {
+	height: 100%;
+	overflow: auto;
+}
+
+/* Моноширинный набор — числа, координаты, размерные надписи */
+:root {
+	--font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+::selection {
+	background: var(--accent);
+	color: var(--on-accent);
+}
+
+* {
+	scrollbar-color: var(--border-color) var(--bg-secondary);
+}

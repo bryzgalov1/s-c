@@ -1,0 +1,31 @@
+.NavLink {
+	display: inline-block;
+	padding: 0 2px;
+	text-decoration: none;
+	cursor: pointer;
+	color: var(--text-secondary);
+	user-select: none;
+	font-size: 15px;
+	line-height: 20px;
+	white-space: nowrap;
+	border-bottom: 2px solid transparent;
+	transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.NavLink:hover {
+	text-decoration: none;
+	color: var(--text-primary);
+}
+
+.NavLink__active {
+	text-decoration: none;
+	cursor: default;
+	color: var(--text-primary);
+	border-bottom-color: var(--accent);
+}
+
+.NavLink__active:hover {
+	text-decoration: none;
+	cursor: default;
+	color: var(--text-primary);
+}

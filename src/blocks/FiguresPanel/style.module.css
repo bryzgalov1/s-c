@@ -1,0 +1,19 @@
+.FiguresPanel {
+	position: relative;
+	display: flex;
+	flex-flow: column nowrap;
+	height: 100%;
+	gap: 7px;
+}
+
+.FiguresPanel__box-top {
+	flex: 0 1 auto;
+	min-height: 0;
+	overflow-y: auto;
+}
+
+.FiguresPanel__box-bottom {
+	flex: 0 0 auto;
+	min-height: 0;
+	overflow-y: auto;
+}

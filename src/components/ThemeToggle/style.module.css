@@ -1,0 +1,30 @@
+.ThemeToggle {
+	position: relative;
+	display: flex;
+	gap: 2px;
+}
+
+:global(.theme-toggle__button) {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: none;
+	border-radius: 0;
+	background: transparent;
+	color: var(--text-secondary);
+	cursor: pointer;
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+:global(.theme-toggle__button:hover) {
+	color: var(--accent);
+	background: var(--accent-dim);
+}
+
+:global([data-theme="dark"]) :global(.theme-toggle__button--dark),
+:global([data-theme="light"]) :global(.theme-toggle__button--light) {
+	color: var(--accent);
+}

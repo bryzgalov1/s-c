@@ -1,0 +1,132 @@
+.button {
+	display: block;
+	width: 100%;
+	padding: 7px 10px;
+	font-size: 15px;
+	line-height: 18px;
+	font-weight: 600;
+	font-family: inherit;
+	color: var(--text-primary);
+	background: transparent;
+	border: none;
+	border-radius: 0;
+	cursor: pointer;
+	transition: background-color 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+.button:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+
+/* primary — основное действие, заливка синькой */
+.button--primary {
+	color: var(--on-accent);
+	background: var(--accent);
+}
+
+.button--primary:hover {
+	background: var(--accent-hover);
+}
+
+.button--primary:active {
+	background: var(--accent-active);
+}
+
+/* secondary — второстепенное действие, контур без заливки */
+.button--secondary {
+	color: var(--text-primary);
+	background: transparent;
+	box-shadow: inset 0 0 0 1px var(--border-color);
+}
+
+.button--secondary:hover {
+	color: var(--accent);
+	background: var(--accent-dim);
+	box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.button--secondary:active {
+	background: var(--accent-soft);
+	box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+/* ghost — тихое действие без рамки и фона */
+.button--ghost {
+	color: var(--text-secondary);
+	background: transparent;
+}
+
+.button--ghost:hover {
+	color: var(--accent);
+	background: var(--accent-dim);
+}
+
+.button--ghost:active {
+	background: var(--accent-soft);
+}
+
+/* danger — необратимое действие, контур красным карандашом */
+.button--danger {
+	color: var(--danger);
+	background: transparent;
+	box-shadow: inset 0 0 0 1px var(--danger);
+}
+
+.button--danger:hover {
+	color: var(--on-danger);
+	background: var(--danger);
+	box-shadow: inset 0 0 0 1px var(--danger);
+}
+
+.button--danger:active {
+	color: var(--on-danger);
+	background: var(--danger);
+	box-shadow: inset 0 0 0 1px var(--danger);
+}
+
+/* Иконочная кнопка: квадратная, в цветах темы */
+.button--icon,
+.button--icon-danger {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 27px;
+	height: 27px;
+	padding: 0;
+	color: var(--text-secondary);
+	background: transparent;
+	border: 1px solid var(--border-color);
+	border-radius: 0;
+}
+
+.button--icon:hover {
+	color: var(--accent);
+	background: var(--accent-dim);
+	border-color: var(--accent);
+	box-shadow: none;
+}
+
+.button--icon:active {
+	background: var(--accent-soft);
+	border-color: var(--accent);
+}
+
+.button--icon-danger:hover {
+	color: var(--on-danger);
+	background: var(--danger);
+	border-color: var(--danger);
+	box-shadow: none;
+}
+
+.button--icon-danger:active {
+	background: var(--danger);
+	border-color: var(--danger);
+}
+
+.button:disabled {
+	opacity: 0.4;
+	cursor: default;
+	pointer-events: none;
+}

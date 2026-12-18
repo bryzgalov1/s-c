@@ -1,0 +1,10 @@
+.CanvasWrap {
+	display: block;
+	background: var(--bg-card);
+	box-shadow: var(--shadow-lg);
+}
+
+.CanvasWrap>canvas {
+	position: absolute;
+	inset: 0;
+}

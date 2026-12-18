@@ -1,0 +1,28 @@
+/* Квадратная ручка — узел привязки, как на чертеже */
+.Pointer {
+	width: 12px;
+	height: 12px;
+	box-sizing: border-box;
+	background: var(--accent);
+	border: 2px solid var(--bg-card);
+
+	position: absolute;
+	left: -6px;
+	top: -6px;
+	cursor: move;
+
+	visibility: hidden;
+}
+
+.Pointer--drag {
+	background: var(--accent-active);
+}
+
+.Pointer--visible {
+	visibility: visible;
+}
+
+.Pointer--focused {
+	outline: 2px solid var(--accent);
+	outline-offset: 3px;
+}
